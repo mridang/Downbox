@@ -40,7 +40,7 @@ public class MusicSearcher {
     *
     * @return
     */
-    public final static BestMatch getBestMatch(String strTitle) {
+    public final static String getBestMatch(String strTitle) {
 
         try {
 

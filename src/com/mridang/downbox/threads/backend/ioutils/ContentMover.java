@@ -48,7 +48,7 @@ public class ContentMover {
     * @param  dirDestinationDirectory  the destination directory
     * @throws                          any exceptions encountered
     */
-    public static void moveFiles(File dirSource, File dirDestination, File dirReference) throws Exception {
+    public static void moveFiles(java.nio.file.Path dirSource, java.nio.file.Path dirDestination, File dirReference) throws Exception {
 
          try {
 

@@ -240,7 +240,7 @@ public class NameCorrector {
     * @param  strFileName  the file name from which to strip URLs
     * @return returns the cleaned file name
     */
-    public static String correctAlbumName(String strFileName) {
+    static String correctAlbumName(String strFileName) {
         logger.info("Cleaning the album name");
 
         strFileName = strFileName.toUpperCase();

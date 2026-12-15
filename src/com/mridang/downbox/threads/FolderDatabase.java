@@ -114,7 +114,7 @@ public class FolderDatabase {
     *
     * @param    strFolderName   the name of the folder to remove
     */
-    public static void delFolder(String strFolderName) {
+    public static void removeFolder(String strFolderName) {
 
         Iterator<String> objLooper = objFolders.iterator();
 
@@ -211,7 +211,7 @@ public class FolderDatabase {
     *
     * @param    strFolderName   the name of the folder to check
     */
-    public static Boolean hasFolder(String strFolderName) {
+    public static boolean hasFolder(String strFolderName) {
 
         Iterator<String> objLooper = objFolders.iterator();
 

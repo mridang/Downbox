@@ -46,7 +46,7 @@ public class SubtitleFetcher {
     *
     * @param  dirDirectory   the directory for whose videos to find subtitles for
     */
-    public static Boolean hasSubtitles(File dirDirectory) throws Exception {
+    public static boolean hasSubtitles(File dirDirectory) throws Exception {
  
          try {
             

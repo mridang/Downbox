@@ -48,10 +48,10 @@ public class SysTray extends Thread {
     public static Shell shell;
     public static MenuItem mimStatus;
     public static Menu mnuRecent;
-    public static Menu mnuFresh;
+    private static Menu mnuFresh;
     public static TrayItem itmTrayItem;
     public static Menu mnuPopup;
-    public static Boolean booShow = true;
+    public static String booShow = "true";
 
    /**
     * This creates the system tray and adds all the controls to it.

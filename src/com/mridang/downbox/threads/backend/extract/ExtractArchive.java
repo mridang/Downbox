@@ -56,7 +56,7 @@ public class ExtractArchive {
                     extractArchives(filItem, objDestinationDirectory);
                 } else {
                     if (FileExtention.getExtention(filItem.getName()).equalsIgnoreCase("RAR")) {
-                        RarExtractor.extractFiles(filItem, objDestinationDirectory);
+                        RarExtractor.extractArchive(filItem, objDestinationDirectory);
                     }
                 }
             }

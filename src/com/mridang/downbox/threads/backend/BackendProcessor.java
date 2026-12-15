@@ -32,7 +32,6 @@ import com.mridang.downbox.helpers.LocalStrings;
 import com.mridang.downbox.helpers.LoggingConfiguration;
 import com.mridang.downbox.helpers.alerters.ErrorMessages;
 import com.mridang.downbox.threads.backend.extract.ExtractArchive;
-import com.mridang.downbox.threads.backend.ioutils.ContentCopier;
 import com.mridang.downbox.threads.backend.ioutils.ContentMover;
 import com.mridang.downbox.threads.backend.rename.RenameDirectory;
 import com.mridang.downbox.threads.backend.subtitles.SubtitleFetcher;

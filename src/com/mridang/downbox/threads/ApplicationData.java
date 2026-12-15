@@ -64,7 +64,7 @@ public class ApplicationData {
     * @param   strName  the name of the configuration to fetch
     * @return           the value of the configuration
     */
-    public static String getProperty(String strName) {
+    public static String getProperty(String strName, String strDefault) {
 
         try {
 

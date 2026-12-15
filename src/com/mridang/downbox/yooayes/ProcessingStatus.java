@@ -75,7 +75,7 @@ public class ProcessingStatus {
    /**
     * This disables the system tray context menu
     */
-    public static void disableMenu() {
+    static void disableMenu() {
 
         SysTray.booShow = false;
 

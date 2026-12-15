@@ -51,7 +51,7 @@ public class RarExtractor {
     * @param    objDestinationDirectory   the destination directory
     * @throws                             any exceptions encountered
     */
-    public static void extractFiles(File objArchive, File objDestinationDirectory) throws Exception {
+    public static void extractArchive(File objArchive, File objDestinationDirectory) throws Exception {
 
         logger.info(String.format("Extracting the compressed file: %s", objArchive.getName()));
 
